@@ -1,0 +1,337 @@
+@charset "utf-8";
+*{
+    overflow-x: hidden;
+}
+  body{
+    direction: rtl;
+    font-size: 10px;
+     background-color: #FFFFFF;
+}
+ #menu{
+     font-weight: bold;
+     text-align: center;
+    border-radius: 20px;
+    background-color:  #F5F5F5;
+     overflow: hidden;
+}
+ #menu img{
+     width: 60px;
+     height: 50px;
+     border-radius: 50px;
+     margin-left: 10PX;
+     margin-right: -550px;
+ }
+ #menu img:hover{
+     transition-duration: 1.5s;
+     transform: rotate(2turn);
+     border-radius: 100%;
+ }
+ .but-nav  {
+    position: absolute;
+    height: 40px;
+    font-size: 18px;
+    margin-top: 13px;
+    margin-right: 340px;
+    border-radius: 10px;
+    background-color: #2850c8;
+    border-style: hidden;
+    color: #FFFFFF;
+
+}
+ .but-nav a{
+     color: #FFFFFF;
+ }
+  li{
+    display: inline-block;
+    padding: 15px;
+    font-size: 18px;
+}
+  a {
+	text-decoration-line: none;
+	font-size: 24px;
+     color: #000b37;
+}
+  ul :hover{
+      transition-duration: 1s;
+      color: #2850c8;
+      font-weight: bold;
+      border-radius: 20px;
+      background-color: rgba(240,250,255,0);
+      border-style: hidden;
+}
+  .imagee img {
+      margin-top: 10px;
+      position: absolute;
+      margin-right: 640px;
+      width: 80px;
+      height: 80px;
+      border-radius: 50px;
+      background-color: #2850c8;
+ }
+  .imagee h1{
+      padding-top: 90px;
+      margin-right: 600px;
+  }
+  .koli{
+      margin-top: 20px;
+      padding-bottom: 10px;
+      background-color: #F5F5F5;
+      border-radius: 40px;
+  }
+  .down p{
+      text-align: center;
+  }
+  .down{
+      position: absolute;
+      padding-top: 5px;
+      padding-bottom: 10px;
+      width: 100%;
+      height: 40px;
+      font-size: 15px;
+      border-radius: 9px;
+      background-color: #2850c8;
+      color: #FFFFFF;
+      font-style: oblique;
+      font-weight:bold;
+  }
+  .right{
+      background-color: #F5F5F5;
+      font-size: 15px;
+  }
+  .right i{
+      margin-right: 10px;
+      margin-top: 20px;
+  }
+  .right p{
+      position: absolute;
+      margin-right: 40px;
+  }
+  .left-down{
+      font-size: 25px;
+      margin-right: 1000px;
+  }
+  .left-down a :hover{
+      transition-duration: 0.5s;
+      color: #FFFFFF;
+      background-color: #2850c8;
+      border-radius: 80px;
+  }
+  .left-up img{
+      padding-right:20px;
+      position: absolute;
+      width: 50px;
+      height: 50px;
+      margin-right: 900px;
+  }
+ .foot {
+ position: absolute;
+}
+ .side-part0 {
+     width: 200px;
+     display: inline-block;
+     background-color: #F5F5F5;
+     border-radius: 10px;
+ }
+ .side-part1 {
+     width: 200px;
+     display: inline-block;
+     background-color: #F5F5F5;
+     border-radius: 10px;
+ }
+ .side-part2{
+     width: 200px;
+     display: inline-block;
+     background-color: #F5F5F5;
+     border-radius: 10px;
+ }
+ .side-part3{
+     width: 200px;
+     display: inline-block;
+     background-color: #13005c;
+     color: #FFFFFF;
+     border-radius: 10px;
+     margin-bottom: 5px;
+ }
+ .side-part4{
+     width: 200px;
+     display: inline-block;
+     background-color: #F5F5F5;
+     border-radius: 10px;
+ }
+ .side-part5{
+     width: 200px;
+     display: inline-block;
+     background-color: #F5F5F5;
+     border-radius: 10px;
+ }
+ .side-part6{
+     width: 200px;
+     display: inline-block;
+     background-color: #F5F5F5;
+     border-radius: 10px;
+ }
+ .main-side i{
+     margin-right: 3px;
+     margin-top: 7px;
+     font-size: 20px;
+     position: absolute;
+ }
+ .main-side h2{
+     margin-right: 40px;
+ }
+ .side-part0 h1{
+     text-align: center;
+     font-size: 18px;
+ }
+ .main-side{
+     position: absolute;
+ }
+
+ .center-left{
+     margin-right: 220px;
+     width: auto;
+     height: 515px;
+     background-color: #F5F5F5;
+     border-radius: 10px;
+ }
+ .center-left h2{
+     margin-right: 20px;
+     font-size: 20px;
+     color: #2850c8;
+ }
+ .button-sabt button{
+     width: 150px;
+     height: 35px;
+     background-color: #2850c8;
+     margin-right: 500px;
+     margin-top: 20px;
+     border-radius: 10px;
+     border-style: hidden;
+     color: #FFFFFF;
+     font-size: 12px;
+ }
+ .button-sabt a{
+     font-size: 20px;
+ }
+ .menu-form select{
+     width: 375px;
+     height: 50px;
+     margin-right: 13px;
+     border-radius: 10px;
+     border-style: hidden;
+     background-color: #FFFFFF;
+ }
+ .adress{
+     margin-top: 10px;
+     margin-right: 10px;
+     width: 1085px;
+     height: 100px;
+     border-radius: 10px;
+     border-style: hidden;
+ }
+ .parag{
+     display: inline;
+
+ }
+ .posti-code{
+     position: absolute;
+     width: 700px;
+     height: 50px;
+     margin-right: 395px;
+     border-style: hidden;
+     border-radius: 10px;
+ }
+ .button-sabt a{
+     color: #FFFFFF;
+ }
+ .button-sabt :hover{
+     transition-duration: 0.8s;
+     color: #13005c;
+     font-weight: bolder;
+     border-radius: 50px;
+     background-color: rgba(240,250,255,0);
+ }
+ .main-side a{
+     font-size: 10px;
+ }
+ .side-part3 a{
+     color: #FFFFFF;
+ }
+ .side-part3 :hover{
+     transition-duration: 0.5s;
+     display: grid;
+     background-color: #2850c8;
+     border-radius: 5px;
+     cursor: help;
+ }
+.side-part3 i:hover{
+    transition-duration: 0.5s;
+    background-color: #e6006f;
+}
+.side-part6 :hover{
+    transition-duration: 0.5s;
+    display: grid;
+    background-color: red;
+    border-radius: 5px;
+    cursor: none;
+}
+.side-part1 :hover{
+    transition-duration: 0.5s;
+    display: grid;
+    background-color: #b9e6ff;
+    border-radius: 5px;
+}
+.side-part2 :hover{
+    transition-duration: 0.5s;
+    display: grid;
+    background-color: #f7b801;
+    border-radius: 5px;
+}
+.side-part5 :hover{
+    transition-duration: 0.5s;
+    display: grid;
+    background-color: #7678ed;
+    border-radius: 5px;
+}
+.side-part4 :hover{
+    transition-duration: 0.5s;
+    display: grid;
+    background-color: #9cec5beb;
+    border-radius: 5px;
+}
+.dargah-bank img{
+    display: inline-block;
+    width: 90px;
+    height: 70px;
+    margin-top: 65px;
+
+}
+.dargah-bank h3{
+    margin-top: 100px;
+    position: absolute;
+    margin-right: 20px;
+    font-size: 20px;
+}
+.dargah{
+    margin-right: 100px;
+}
+.parag p{
+    position:absolute;
+    margin-right: 650px;
+}
+.parag .gheimat{
+    font-size: 15px;
+    margin-right: 25px;
+}
+.parag .majmo{
+    font-size: 15px;
+}
+.gheimat span{
+    color: #e6006f;
+}
+.majmo span{
+    color: chartreuse;
+}
+
+/* CSS Document */
+
